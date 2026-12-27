@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shahanas Designing Hub | shahanasdesigns.in</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Serif) & Inter (Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #faf9f6;
+      color: #1c1917;
+    }
+    .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    @keyframes pulseHighlight {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(28, 25, 23, 0);
+      }
+      50% {
+        box-shadow: 0 0 0 5px rgba(28, 25, 23, 0.28);
+      }
+    }
+    .highlight-card {
+      animation: pulseHighlight 1.2s ease-in-out 2;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body id="top" class="antialiased selection:bg-stone-900 selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- 1. Sticky Header                                                      -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-30 bg-[#faf9f6]/95 backdrop-blur border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="#top" class="flex flex-col leading-tight shrink-0">
+        <span class="serif text-2xl sm:text-[26px] font-semibold tracking-tight text-stone-900">
+          Shahanas Designing Hub
+        </span>
+        <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-stone-500">
+          shahanasdesigns.in
+        </span>
+      </a>
+
+      <nav class="flex items-center gap-4 sm:gap-6">
+        <a href="#stitching" class="hidden sm:inline-block text-sm text-stone-600 hover:text-stone-900 transition">
+          Custom Stitching
+        </a>
+        <button
+          id="bagBtn"
+          type="button"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-stone-900 text-white text-sm font-medium hover:bg-stone-800 transition shadow-sm"
+        >
+          <span>Bag</span>
+          <span
+            id="bagCount"
+            class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-xs font-semibold bg-white text-stone-900 rounded-full"
+          >
+            0
+          </span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =================================================================== -->
+    <!-- 2. Hero Section                                                     -->
+    <!-- =================================================================== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-16 grid md:grid-cols-2 gap-8 lg:gap-12 items-center">
+      <div>
+        <p class="text-[11px] sm:text-xs uppercase tracking-[0.22em] text-stone-500 mb-3">
+          Boutique Edit · Kerala
+        </p>
+        <h1 class="serif text-5xl sm:text-6xl font-semibold text-stone-900 leading-[1.08] tracking-tight mb-5">
+          Crafted Styles &amp; <span class="italic font-normal">Custom Stitching</span>
+        </h1>
+        <p class="text-stone-600 text-sm sm:text-base leading-relaxed max-w-md mb-7">
+          Timeless ethnic silhouettes, handpicked festive suits, and bespoke tailoring crafted in Kerala. Browse our collection and place your order directly on WhatsApp.
+        </p>
+        <div class="flex flex-wrap items-center gap-3">
+          <a
+            href="#collection"
+            class="px-6 py-3 rounded-full bg-stone-900 text-white text-sm font-medium hover:bg-stone-800 transition shadow-sm"
+          >
+            Shop Collection
+          </a>
+          <a
+            id="heroWaBtn"
+            href="https://wa.me/918113900055"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-6 py-3 rounded-full border border-stone-300 bg-white text-stone-800 text-sm font-medium hover:bg-stone-100 hover:border-stone-400 transition"
+          >
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Featured Editorial Portrait Card -->
+      <div class="relative rounded-2xl overflow-hidden shadow-md bg-stone-200 border border-stone-200 aspect-[4/5] max-h-[520px] w-full">
+        <img
+          src="./shahanasdesigns.in/IMG-20261226-WA0328.jpg"
+          alt="Shahanas Designing Hub featured ethnic suit"
+          onerror="this.onerror=null;this.src='https://placehold.co/800x1000/e7e5e4/1c1917?text=Shahanas+Designing+Hub';"
+          class="w-full h-full object-cover object-top"
+        />
+        <div class="absolute bottom-3.5 left-3.5 bg-white/90 backdrop-blur-sm px-3.5 py-1.5 rounded-full text-xs font-medium text-stone-900 shadow-sm">
+          Made to Order · Fast Dispatch
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. All Collections Section                                          -->
+    <!-- =================================================================== -->
+    <section id="collection" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 border-t border-stone-200">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <p class="text-xs uppercase tracking-[0.22em] text-stone-500 mb-1">Curated Edit</p>
+          <h2 class="serif text-4xl font-semibold text-stone-900">All Collections</h2>
+        </div>
+
+        <div class="flex items-center gap-3 w-full sm:w-auto">
+          <div class="relative flex-1 sm:w-64">
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search styles..."
+              class="w-full px-4 py-2 rounded-full border border-stone-300 bg-white text-sm text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-stone-900 transition"
+            />
+          </div>
+          <span id="pieceCount" class="text-sm text-stone-500 whitespace-nowrap shrink-0">
+            10 Pieces
+          </span>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div id="categoryBar" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-6"></div>
+
+      <!-- Responsive Product Grid: 2 cols mobile, 3 tablet, 4 desktop -->
+      <div id="productGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5"></div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. Custom Stitching Inquiry Form                                    -->
+    <!-- =================================================================== -->
+    <section id="stitching" class="max-w-4xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
+      <div class="bg-white border border-stone-200 rounded-2xl p-6 sm:p-10 shadow-sm">
+        <p class="text-xs uppercase tracking-[0.22em] text-stone-500 mb-1">Bespoke Tailoring</p>
+        <h2 class="serif text-3xl sm:text-4xl font-semibold text-stone-900 mb-2">
+          Custom Stitching Inquiry
+        </h2>
+        <p class="text-stone-600 text-sm sm:text-base mb-6 max-w-2xl">
+          Have a fabric or design in mind? Tell us your garment type and preferences, and we will confirm measurements, pricing, and delivery timelines directly on WhatsApp.
+        </p>
+
+        <form id="stitchForm" class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label for="garmentType" class="block text-xs uppercase tracking-wider text-stone-500 mb-1.5">
+              Garment Type
+            </label>
+            <select
+              id="garmentType"
+              class="w-full px-4 py-2.5 rounded-xl border border-stone-300 bg-[#faf9f6] text-sm focus:bg-white focus:outline-none focus:border-stone-900"
+            >
+              <option>Blouse (Designer / Bridal)</option>
+              <option>Churidar / Salwar Set</option>
+              <option>Gown / Anarkali</option>
+              <option>Shirt / Kurta</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="fabricOption" class="block text-xs uppercase tracking-wider text-stone-500 mb-1.5">
+              Fabric Option
+            </label>
+            <select
+              id="fabricOption"
+              class="w-full px-4 py-2.5 rounded-xl border border-stone-300 bg-[#faf9f6] text-sm focus:bg-white focus:outline-none focus:border-stone-900"
+            >
+              <option>I will provide my own fabric</option>
+              <option>Suggest &amp; source fabric from the hub</option>
+              <option>Cotton / Linen</option>
+              <option>Silk / Tissue / Organza</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="custName" class="block text-xs uppercase tracking-wider text-stone-500 mb-1.5">
+              Your Name (optional)
+            </label>
+            <input
+              id="custName"
+              type="text"
+              placeholder="e.g., Ananya Nair"
+              class="w-full px-4 py-2.5 rounded-xl border border-stone-300 bg-[#faf9f6] text-sm focus:bg-white focus:outline-none focus:border-stone-900"
+            />
+          </div>
+
+          <div>
+            <label for="custNotes" class="block text-xs uppercase tracking-wider text-stone-500 mb-1.5">
+              Design Notes &amp; Measurements
+            </label>
+            <input
+              id="custNotes"
+              type="text"
+              placeholder="Neck style, sleeve length, or measurements"
+              class="w-full px-4 py-2.5 rounded-xl border border-stone-300 bg-[#faf9f6] text-sm focus:bg-white focus:outline-none focus:border-stone-900"
+            />
+          </div>
+
+          <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
+            <button
+              type="button"
+              id="openSizeGuideBtn"
+              class="text-sm text-stone-700 underline underline-offset-4 hover:text-stone-900 transition"
+            >
+              View Size Guide
+            </button>
+            <button
+              type="submit"
+              class="px-7 py-3 rounded-full bg-stone-900 text-white text-sm font-medium hover:bg-stone-800 transition shadow-sm"
+            >
+              Book Stitching on WhatsApp
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 6. Footer                                                             -->
+  <!-- ===================================================================== -->
+  <footer class="border-t border-stone-200 bg-white mt-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 grid sm:grid-cols-3 gap-8 text-sm">
+      <div>
+        <p class="serif text-2xl font-semibold text-stone-900">Shahanas Designing Hub</p>
+        <p class="text-[11px] uppercase tracking-[0.2em] text-stone-500 mb-3">shahanasdesigns.in</p>
+        <p class="text-stone-600 leading-relaxed max-w-xs">
+          Curated ethnic wear, festive sets, and bespoke tailoring crafted with care. Orders confirmed personally over WhatsApp.
+        </p>
+      </div>
+
+      <div>
+        <p class="font-semibold text-stone-900 mb-3">Explore</p>
+        <ul class="space-y-2 text-stone-600">
+          <li><a href="#collection" class="hover:text-stone-900 transition">Shop Collection</a></li>
+          <li><a href="#stitching" class="hover:text-stone-900 transition">Custom Stitching</a></li>
+          <li><button type="button" id="footerBagBtn" class="hover:text-stone-900 transition">Shopping Bag</button></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="font-semibold text-stone-900 mb-3">Order Directly</p>
+        <p class="text-stone-600 mb-4">Have a question about sizing, colours, or shipping?</p>
+        <a
+          id="footerWaBtn"
+          href="https://wa.me/918113900055"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-block px-5 py-2.5 rounded-full border border-stone-300 text-stone-900 font-medium hover:bg-stone-100 transition"
+        >
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="border-t border-stone-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-2 text-xs text-stone-500">
+        <span>&copy; 2026 Shahanas Designing Hub (shahanasdesigns.in). All rights reserved.</span>
+        <button type="button" id="openAdminBtn" class="underline underline-offset-4 hover:text-stone-900 transition">
+          Manage Store
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 7. Shopping Bag Slide-Over Drawer                                     -->
+  <!-- ===================================================================== -->
+  <div id="bagDrawer" class="fixed inset-0 z-50 hidden">
+    <div id="bagOverlay" class="absolute inset-0 bg-stone-900/45 backdrop-blur-[1px]"></div>
+    <aside class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col">
+      <div class="p-5 border-b border-stone-200 flex items-center justify-between">
+        <h3 class="serif text-2xl font-semibold text-stone-900">
+          Your Bag (<span id="bagDrawerCount">0</span>)
+        </h3>
+        <button type="button" id="closeBag" aria-label="Close bag" class="w-8 h-8 rounded-full hover:bg-stone-100 text-stone-500 hover:text-stone-900 text-2xl leading-none flex items-center justify-center">
+          &times;
+        </button>
+      </div>
+
+      <div id="bagItems" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
+
+      <div class="p-5 border-t border-stone-200 bg-[#faf9f6] space-y-3">
+        <input
+          id="orderNotes"
+          type="text"
+          placeholder="Order details / size notes (optional)"
+          class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 bg-white text-sm focus:outline-none focus:border-stone-900"
+        />
+        <div class="flex justify-between text-base font-semibold text-stone-900">
+          <span>Estimated Total</span>
+          <span id="bagTotal">₹0</span>
+        </div>
+        <button
+          type="button"
+          id="checkoutBtn"
+          class="w-full py-3 rounded-full bg-stone-900 text-white text-sm font-medium hover:bg-stone-800 transition shadow-sm"
+        >
+          Place Order on WhatsApp
+        </button>
+        <p class="text-[11px] text-center text-stone-500">
+          Payment &amp; shipping will be confirmed in your WhatsApp chat.
+        </p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 8. Manage Store Slide-Over Drawer                                     -->
+  <!-- ===================================================================== -->
+  <div id="adminDrawer" class="fixed inset-0 z-50 hidden">
+    <div id="adminOverlay" class="absolute inset-0 bg-stone-900/45 backdrop-blur-[1px]"></div>
+    <aside class="absolute right-0 top-0 bottom-0 w-full max-w-lg bg-white shadow-2xl flex flex-col">
+      <div class="p-5 border-b border-stone-200 flex items-center justify-between gap-4">
+        <div>
+          <h3 class="serif text-2xl font-semibold text-stone-900">Manage Store</h3>
+          <p class="text-xs text-stone-500">Saves in this browser. Export JSON to publish permanently on GitHub.</p>
+        </div>
+        <button type="button" id="closeAdmin" aria-label="Close manager" class="w-8 h-8 rounded-full hover:bg-stone-100 text-stone-500 hover:text-stone-900 text-2xl leading-none flex items-center justify-center">
+          &times;
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-5 space-y-6 text-sm">
+        <!-- WhatsApp Number -->
+        <div class="space-y-2">
+          <h4 class="font-semibold text-stone-900">1. WhatsApp Business Number</h4>
+          <div class="flex gap-2">
+            <input
+              id="adminWaInput"
+              type="text"
+              placeholder="e.g. 918113900055"
+              class="flex-1 px-3.5 py-2 rounded-xl border border-stone-300 focus:outline-none focus:border-stone-900"
+            />
+            <button type="button" id="saveWaBtn" class="px-5 py-2 rounded-xl bg-stone-900 text-white font-medium hover:bg-stone-800 transition">
+              Save
+            </button>
+          </div>
+        </div>
+
+        <!-- Add New Product -->
+        <div class="space-y-2.5 pt-4 border-t border-stone-200">
+          <h4 class="font-semibold text-stone-900">2. Add New Product</h4>
+          <input
+            id="newProdName"
+            type="text"
+            placeholder="Product Name"
+            class="w-full px-3.5 py-2 rounded-xl border border-stone-300 focus:outline-none focus:border-stone-900"
+          />
+          <div class="grid grid-cols-2 gap-2.5">
+            <input
+              id="newProdPrice"
+              type="number"
+              min="1"
+              placeholder="Price (₹)"
+              class="px-3.5 py-2 rounded-xl border border-stone-300 focus:outline-none focus:border-stone-900"
+            />
+            <select
+              id="newProdCat"
+              class="px-3.5 py-2 rounded-xl border border-stone-300 bg-white focus:outline-none focus:border-stone-900"
+            >
+              <option>Kurtis &amp; Ethnic</option>
+              <option>Anarkali Sets</option>
+              <option>Casual Wear</option>
+              <option>Sarees</option>
+              <option>Custom Stitching</option>
+            </select>
+          </div>
+          <input
+            id="newProdSizes"
+            type="text"
+            placeholder="Sizes (e.g. S, M, L, XL)"
+            class="w-full px-3.5 py-2 rounded-xl border border-stone-300 focus:outline-none focus:border-stone-900"
+          />
+          <input
+            id="newProdImg"
+            type="text"
+            placeholder="Image filename (e.g. IMG-20261226-WA0094.jpg)"
+            class="w-full px-3.5 py-2 rounded-xl border border-stone-300 focus:outline-none focus:border-stone-900"
+          />
+          <textarea
+            id="newProdDesc"
+            rows="2"
+            placeholder="Short description"
+            class="w-full px-3.5 py-2 rounded-xl border border-stone-300 focus:outline-none focus:border-stone-900"
+          ></textarea>
+          <button
+            type="button"
+            id="addProdBtn"
+            class="w-full py-2.5 rounded-xl bg-stone-900 text-white font-medium hover:bg-stone-800 transition"
+          >
+            + Add Product to Store
+          </button>
+        </div>
+
+        <!-- Catalog List -->
+        <div class="space-y-2.5 pt-4 border-t border-stone-200">
+          <div class="flex items-center justify-between">
+            <h4 class="font-semibold text-stone-900">
+              3. Current Catalog (<span id="adminCatalogCount">0</span>)
+            </h4>
+            <button type="button" id="resetDemoBtn" class="text-xs text-red-600 underline hover:text-red-800">
+              Reset Defaults
+            </button>
+          </div>
+          <div id="adminCatalogList" class="space-y-2 max-h-56 overflow-y-auto pr-1"></div>
+        </div>
+
+        <!-- Export JSON -->
+        <div class="space-y-2.5 pt-4 border-t border-stone-200">
+          <h4 class="font-semibold text-stone-900">4. Export products.json</h4>
+          <div class="grid grid-cols-2 gap-2.5">
+            <button
+              type="button"
+              id="copyJsonBtn"
+              class="py-2.5 rounded-xl border border-stone-300 text-stone-900 font-medium hover:bg-stone-50 transition"
+            >
+              Copy JSON
+            </button>
+            <button
+              type="button"
+              id="downloadJsonBtn"
+              class="py-2.5 rounded-xl bg-stone-900 text-white font-medium hover:bg-stone-800 transition"
+            >
+              Download JSON
+            </button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 9. Size Guide Modal                                                   -->
+  <!-- ===================================================================== -->
+  <div id="sizeModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div id="sizeOverlay" class="absolute inset-0 bg-stone-900/50 backdrop-blur-[1px]"></div>
+    <div class="relative bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-stone-200">
+      <div class="flex items-center justify-between mb-4">
+        <div>
+          <h3 class="serif text-2xl font-semibold text-stone-900">Size Guide</h3>
+          <p class="text-xs text-stone-500">Standard Indian women's garment measurements</p>
+        </div>
+        <button type="button" id="closeSizeModal" aria-label="Close size guide" class="w-8 h-8 rounded-full hover:bg-stone-100 text-stone-500 hover:text-stone-900 text-2xl leading-none flex items-center justify-center">
+          &times;
+        </button>
+      </div>
+
+      <div class="inline-flex p-1 rounded-full bg-stone-100 border border-stone-200 mb-4">
+        <button type="button" id="unitInBtn" class="px-4 py-1 rounded-full text-xs font-medium bg-stone-900 text-white transition">
+          Inches
+        </button>
+        <button type="button" id="unitCmBtn" class="px-4 py-1 rounded-full text-xs font-medium text-stone-700 hover:text-stone-900 transition">
+          cm
+        </button>
+      </div>
+
+      <div class="overflow-x-auto border border-stone-200 rounded-xl">
+        <table class="w-full text-sm text-left border-collapse">
+          <thead>
+            <tr class="bg-[#faf9f6] border-b border-stone-200 text-xs uppercase tracking-wider text-stone-500">
+              <th class="py-2.5 px-4 font-semibold text-stone-900">Size</th>
+              <th class="py-2.5 px-3">Bust</th>
+              <th class="py-2.5 px-3">Waist</th>
+              <th class="py-2.5 px-3">Hip</th>
+              <th class="py-2.5 px-3">Shoulder</th>
+            </tr>
+          </thead>
+          <tbody id="sizeTableBody" class="divide-y divide-stone-100"></tbody>
+        </table>
+      </div>
+
+      <p class="text-xs text-stone-500 mt-4 leading-relaxed">
+        Need a custom fit? Select <strong>Custom</strong> or share your measurements directly in the WhatsApp order notes—we will confirm before stitching or dispatch.
+      </p>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 10. Image Lightbox & Toast                                            -->
+  <!-- ===================================================================== -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-stone-950/90 backdrop-blur-sm flex flex-col items-center justify-center p-4">
+    <button type="button" id="closeLightbox" aria-label="Close preview" class="absolute top-4 right-5 text-white/80 hover:text-white text-3xl leading-none">
+      &times;
+    </button>
+    <img id="lightboxImg" src="" alt="Product Preview" class="max-h-[82vh] max-w-[92vw] object-contain rounded-xl shadow-2xl" />
+    <p id="lightboxCaption" class="text-white/90 serif text-xl mt-3 text-center"></p>
+  </div>
+
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] hidden px-5 py-2.5 rounded-full bg-stone-900 text-white text-sm shadow-lg whitespace-nowrap"></div>
+
+  <!-- ===================================================================== -->
+  <!-- Storefront Logic                                                      -->
+  <!-- ===================================================================== -->
+  <script>
+    const IMG_BASE = "./shahanasdesigns.in/";
+    const DEFAULT_WA = "918113900055";
+    const STORAGE_WA_KEY = "sdh_wa_number";
+    const STORAGE_PRODUCTS_KEY = "sdh_products_clean_v1";
+
+    const DEFAULT_PRODUCTS = [
+      {
+        id: "p1",
+        name: "Crimson Printed Button-Down Kurti Set",
+        price: 1190,
+        category: "Kurtis & Ethnic",
+        sizes: ["M", "L"],
+        image: "IMG-20261226-WA0094.jpg",
+        desc: "Rich red straight-cut button-down kurti paired with matching printed pants."
+      },
+      {
+        id: "p2",
+        name: "Maroon Bandhani Ethnic Suit Set",
+        price: 1890,
+        category: "Kurtis & Ethnic",
+        sizes: ["S", "M", "L", "XL"],
+        image: "IMG-20261226-WA0293.jpg",
+        desc: "Deep maroon geometric-print kurta set with tassel neckline and matching dupatta."
+      },
+      {
+        id: "p3",
+        name: "Maroon & Indigo Ajrakh Anarkali Set",
+        price: 2190,
+        category: "Anarkali Sets",
+        sizes: ["M", "L", "XL"],
+        image: "IMG-20261226-WA0297.jpg",
+        desc: "Flared Ajrakh-inspired maroon and blue motif Anarkali paired with a printed dupatta."
+      },
+      {
+        id: "p4",
+        name: "Rani Pink Bandhani Flared Suit Set",
+        price: 1690,
+        category: "Anarkali Sets",
+        sizes: ["S", "M", "L", "XL"],
+        image: "IMG-20261226-WA0303.jpg",
+        desc: "Bright rani pink flared kurta set accented with orange circular Bandhani motifs."
+      },
+      {
+        id: "p5",
+        name: "Rust Terracotta Embroidered Suit Set",
+        price: 1790,
+        category: "Kurtis & Ethnic",
+        sizes: ["M", "L", "XL"],
+        image: "IMG-20261226-WA0315.jpg",
+        desc: "Warm terracotta kurta with mirror-embroidered yoke and Ajrakh printed dupatta."
+      },
+      {
+        id: "p6",
+        name: "Wine Berry Ajrakh Dupatta Suit Set",
+        price: 1850,
+        category: "Kurtis & Ethnic",
+        sizes: ["M", "L", "XL"],
+        image: "IMG-20261226-WA0321.jpg",
+        desc: "Deep wine straight kurta with intricate sleeve detailing and matching printed dupatta."
+      },
+      {
+        id: "p7",
+        name: "Heritage Maroon Flared Anarkali Suit",
+        price: 2290,
+        category: "Anarkali Sets",
+        sizes: ["S", "M", "L", "XL"],
+        image: "IMG-20261226-WA0328.jpg",
+        desc: "Classic maroon block-print Anarkali with mirror-work V-neck and sheer dupatta."
+      },
+      {
+        id: "p8",
+        name: "Crimson & Black Embroidered Suit Set",
+        price: 1750,
+        category: "Kurtis & Ethnic",
+        sizes: ["M", "L", "XL"],
+        image: "IMG-20261226-WA0347.jpg",
+        desc: "Vibrant red kurta with detailed yoke embroidery and bold black-red printed dupatta."
+      },
+      {
+        id: "p9",
+        name: "Ivory Hand-Painted Floral Co-ord Set",
+        price: 1590,
+        category: "Casual Wear",
+        sizes: ["S", "M", "L", "XL"],
+        image: "IMG-20261226-WA0361.jpg",
+        desc: "Minimalist ivory straight kurta set featuring hand-drawn black lily artwork."
+      },
+      {
+        id: "p10",
+        name: "Burnt Orange Floral Appliqué Suit Set",
+        price: 1890,
+        category: "Kurtis & Ethnic",
+        sizes: ["M", "L", "XL"],
+        image: "IMG-20261226-WA0368.jpg",
+        desc: "Vibrant burnt orange kurta set with floral embroidery and matching dupatta."
+      }
+    ];
+
+    const SIZE_DATA = {
+      in: [
+        ["S", '36"', '30"', '38"', '14"'],
+        ["M", '38"', '32"', '40"', '14.5"'],
+        ["L", '40"', '34"', '42"', '15"'],
+        ["XL", '42"', '36"', '44"', '15.5"']
+      ],
+      cm: [
+        ["S", "91 cm", "76 cm", "97 cm", "36 cm"],
+        ["M", "97 cm", "81 cm", "102 cm", "37 cm"],
+        ["L", "102 cm", "86 cm", "107 cm", "38 cm"],
+        ["XL", "107 cm", "91 cm", "112 cm", "39 cm"]
+      ]
+    };
+
+    // Load saved state safely
+    let whatsappNumber = DEFAULT_WA;
+    let products = DEFAULT_PRODUCTS.slice();
+    try {
+      const savedWa = localStorage.getItem(STORAGE_WA_KEY);
+      if (savedWa) whatsappNumber = savedWa;
+      const savedProducts = JSON.parse(localStorage.getItem(STORAGE_PRODUCTS_KEY) || "null");
+      if (Array.isArray(savedProducts) && savedProducts.length > 0) {
+        products = savedProducts;
+      }
+    } catch (err) {
+      products = DEFAULT_PRODUCTS.slice();
+    }
+
+    let activeCategory = "All";
+    let bag = [];
+    let toastTimer = null;
+
+    function formatINR(value) {
+      return "₹" + Number(value || 0).toLocaleString("en-IN");
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function resolveImagePath(img) {
+      if (!img) return "https://placehold.co/600x800/e7e5e4/1c1917?text=Shahanas+Design";
+      if (img.startsWith("http://") || img.startsWith("https://") || img.startsWith("./")) {
+        return img;
+      }
+      return IMG_BASE + img;
+    }
+
+    function fallbackPlaceholder(name) {
+      return "https://placehold.co/600x800/e7e5e4/1c1917?text=" + encodeURIComponent((name || "Boutique Piece").slice(0, 22));
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      toast.textContent = message;
+      toast.classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add("hidden"), 2200);
+    }
+
+    function syncWhatsAppLinks() {
+      const url = "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent("Hi Shahanas Designing Hub, I would like to inquire about your collection.");
+      document.getElementById("heroWaBtn").href = url;
+      document.getElementById("footerWaBtn").href = url;
+      document.getElementById("adminWaInput").value = whatsappNumber;
+    }
+
+    function renderCategories() {
+      const categories = ["All", "Kurtis & Ethnic", "Anarkali Sets", "Casual Wear"];
+      products.forEach((p) => {
+        if (p.category && !categories.includes(p.category)) {
+          categories.push(p.category);
+        }
+      });
+
+      const bar = document.getElementById("categoryBar");
+      bar.innerHTML = categories.map((cat) => {
+        const isActive = activeCategory === cat;
+        return `
+          <button
+            type="button"
+            data-cat="${escapeHtml(cat)}"
+            class="shrink-0 px-4 py-1.5 rounded-full text-sm border transition ${
+              isActive
+                ? "bg-stone-900 text-white border-stone-900 font-medium"
+                : "bg-white text-stone-700 border-stone-300 hover:border-stone-900 hover:text-stone-900"
+            }"
+          >
+            ${escapeHtml(cat)}
+          </button>
+        `;
+      }).join("");
+
+      bar.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.dataset.cat;
+          renderCategories();
+          renderProducts();
+        });
+      });
+    }
+
+    function renderProducts() {
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+      const filtered = products.filter((p) => {
+        const matchCat = activeCategory === "All" || p.category === activeCategory;
+        const matchQuery =
+          !query ||
+          (p.name || "").toLowerCase().includes(query) ||
+          (p.category || "").toLowerCase().includes(query) ||
+          (p.desc || "").toLowerCase().includes(query);
+        return matchCat && matchQuery;
+      });
+
+      document.getElementById("pieceCount").textContent = `${filtered.length} ${filtered.length === 1 ? "Piece" : "Pieces"}`;
+      const grid = document.getElementById("productGrid");
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full text-center py-14 px-4">
+            <p class="serif text-2xl text-stone-900 mb-2">No pieces found</p>
+            <p class="text-sm text-stone-500 mb-4">Try clearing your search or switching categories.</p>
+            <button type="button" id="resetFiltersBtn" class="px-5 py-2 rounded-full border border-stone-300 bg-white text-sm text-stone-800 hover:border-stone-900 transition">
+              Reset Filters
+            </button>
+          </div>
+        `;
+        document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+          document.getElementById("searchInput").value = "";
+          activeCategory = "All";
+          renderCategories();
+          renderProducts();
+        });
+        return;
+      }
+
+      grid.innerHTML = filtered.map((p) => {
+        const imgSrc = resolveImagePath(p.image);
+        const fallback = fallbackPlaceholder(p.name);
+        const sizesText = Array.isArray(p.sizes) ? p.sizes.join(", ") : "M, L";
+
+        return `
+          <article id="product-${escapeHtml(p.id)}" class="bg-white border border-stone-200 rounded-2xl overflow-hidden flex flex-col hover:shadow-md transition scroll-mt-24">
+            <div class="relative aspect-[3/4] bg-stone-200 overflow-hidden cursor-zoom-in group" data-lightbox-src="${escapeHtml(imgSrc)}" data-lightbox-title="${escapeHtml(p.name)}">
+              <img
+                src="${escapeHtml(imgSrc)}"
+                alt="${escapeHtml(p.name)}"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='${fallback}';"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500"
+              />
+            </div>
+
+            <div class="p-3.5 sm:p-4 flex flex-col flex-1">
+              <p class="text-[10px] sm:text-[11px] uppercase tracking-wider text-stone-500">${escapeHtml(p.category)}</p>
+              <h3 class="serif text-lg sm:text-xl font-semibold text-stone-900 leading-snug mt-0.5 line-clamp-2">
+                ${escapeHtml(p.name)}
+              </h3>
+              <p class="text-xs text-stone-500 leading-relaxed mt-1 line-clamp-2 flex-1">
+                ${escapeHtml(p.desc)}
+              </p>
+
+              <div class="mt-3 pt-3 border-t border-stone-100 flex items-center justify-between gap-2">
+                <span class="text-sm sm:text-base font-semibold text-stone-900">${formatINR(p.price)}</span>
+                <span class="text-[11px] text-stone-500">Sizes: ${escapeHtml(sizesText)}</span>
+              </div>
+
+              <button
+                type="button"
+                data-add-id="${escapeHtml(p.id)}"
+                class="mt-3 w-full py-2.5 rounded-full bg-stone-900 text-white text-xs font-medium uppercase tracking-wider hover:bg-stone-800 transition"
+              >
+                Add to Bag
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-lightbox-src]").forEach((el) => {
+        el.addEventListener("click", () => {
+          openLightbox(el.dataset.lightboxSrc, el.dataset.lightboxTitle);
+        });
+      });
+
+      grid.querySelectorAll("[data-add-id]").forEach((btn) => {
+        btn.addEventListener("click", () => addToBag(btn.dataset.addId));
+      });
+    }
+
+    function openLightbox(src, title) {
+      const imgEl = document.getElementById("lightboxImg");
+      imgEl.onerror = function () {
+        this.onerror = null;
+        this.src = fallbackPlaceholder(title);
+      };
+      imgEl.src = src;
+      imgEl.alt = title || "Product preview";
+      document.getElementById("lightboxCaption").textContent = title || "";
+      document.getElementById("lightbox").classList.remove("hidden");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.add("hidden");
+    }
+
+    function addToBag(id) {
+      const prod = products.find((p) => p.id === id);
+      if (!prod) return;
+      const existing = bag.find((item) => item.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        bag.push({ ...prod, qty: 1 });
+      }
+      renderBag();
+      showToast(`Added "${prod.name}" to bag`);
+    }
+
+    function updateBagQty(id, delta) {
+      const item = bag.find((x) => x.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        bag = bag.filter((x) => x.id !== id);
+      }
+      renderBag();
+    }
+
+    function renderBag() {
+      const totalQty = bag.reduce((sum, item) => sum + item.qty, 0);
+      const totalAmt = bag.reduce((sum, item) => sum + item.price * item.qty, 0);
+      document.getElementById("bagCount").textContent = totalQty;
+      document.getElementById("bagDrawerCount").textContent = totalQty;
+      document.getElementById("bagTotal").textContent = formatINR(totalAmt);
+
+      const container = document.getElementById("bagItems");
+      if (bag.length === 0) {
+        container.innerHTML = `<p class="text-sm text-stone-500 text-center py-10">Your bag is currently empty.</p>`;
+        return;
+      }
+
+      container.innerHTML = bag.map((item) => {
+        const imgSrc = resolveImagePath(item.image);
+        const fallback = fallbackPlaceholder(item.name);
+        return `
+          <div class="flex gap-3.5 pb-4 border-b border-stone-100 last:border-b-0">
+            <img
+              src="${escapeHtml(imgSrc)}"
+              alt="${escapeHtml(item.name)}"
+              onerror="this.onerror=null;this.src='${fallback}';"
+              class="w-16 h-20 object-cover object-top rounded-lg bg-stone-200 shrink-0"
+            />
+            <div class="flex-1 min-w-0">
+              <p class="serif text-lg font-semibold text-stone-900 leading-tight truncate">${escapeHtml(item.name)}</p>
+              <p class="text-xs text-stone-500 mt-0.5">${formatINR(item.price)} each</p>
+              <div class="flex items-center justify-between mt-2.5">
+                <div class="inline-flex items-center border border-stone-300 rounded-full">
+                  <button type="button" data-dec="${escapeHtml(item.id)}" class="w-7 h-7 text-sm hover:bg-stone-100 rounded-l-full">−</button>
+                  <span class="px-2.5 text-xs font-medium">${item.qty}</span>
+                  <button type="button" data-inc="${escapeHtml(item.id)}" class="w-7 h-7 text-sm hover:bg-stone-100 rounded-r-full">+</button>
+                </div>
+                <span class="text-sm font-semibold text-stone-900">${formatINR(item.price * item.qty)}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      container.querySelectorAll("[data-dec]").forEach((btn) => {
+        btn.addEventListener("click", () => updateBagQty(btn.dataset.dec, -1));
+      });
+      container.querySelectorAll("[data-inc]").forEach((btn) => {
+        btn.addEventListener("click", () => updateBagQty(btn.dataset.inc, 1));
+      });
+    }
+
+    function renderAdminCatalog() {
+      document.getElementById("adminCatalogCount").textContent = products.length;
+      const list = document.getElementById("adminCatalogList");
+      list.innerHTML = products.map((p) => `
+        <div class="flex items-center justify-between gap-3 p-2.5 rounded-xl border border-stone-200 bg-[#faf9f6]">
+          <div class="min-w-0">
+            <p class="font-medium text-stone-900 truncate">${escapeHtml(p.name)}</p>
+            <p class="text-xs text-stone-500">${formatINR(p.price)} · ${escapeHtml(p.category)}</p>
+          </div>
+          <button type="button" data-del="${escapeHtml(p.id)}" class="text-xs text-red-600 hover:underline shrink-0">
+            Delete
+          </button>
+        </div>
+      `).join("");
+
+      list.querySelectorAll("[data-del]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          products = products.filter((p) => p.id !== btn.dataset.del);
+          saveProducts();
+          renderCategories();
+          renderProducts();
+          renderAdminCatalog();
+          showToast("Product removed");
+        });
+      });
+    }
+
+    function saveProducts() {
+      try {
+        localStorage.setItem(STORAGE_PRODUCTS_KEY, JSON.stringify(products));
+      } catch (err) {
+        // Ignore storage errors in restricted previews
+      }
+    }
+
+    function renderSizeTable(unit) {
+      const tbody = document.getElementById("sizeTableBody");
+      tbody.innerHTML = SIZE_DATA[unit].map((row) => `
+        <tr class="hover:bg-[#faf9f6]">
+          <td class="py-2.5 px-4 font-semibold text-stone-900">${row[0]}</td>
+          <td class="py-2.5 px-3 text-stone-600">${row[1]}</td>
+          <td class="py-2.5 px-3 text-stone-600">${row[2]}</td>
+          <td class="py-2.5 px-3 text-stone-600">${row[3]}</td>
+          <td class="py-2.5 px-3 text-stone-600">${row[4]}</td>
+        </tr>
+      `).join("");
+
+      document.getElementById("unitInBtn").className =
+        unit === "in"
+          ? "px-4 py-1 rounded-full text-xs font-medium bg-stone-900 text-white transition"
+          : "px-4 py-1 rounded-full text-xs font-medium text-stone-700 hover:text-stone-900 transition";
+      document.getElementById("unitCmBtn").className =
+        unit === "cm"
+          ? "px-4 py-1 rounded-full text-xs font-medium bg-stone-900 text-white transition"
+          : "px-4 py-1 rounded-full text-xs font-medium text-stone-700 hover:text-stone-900 transition";
+    }
+
+    // Event Listeners
+    document.getElementById("searchInput").addEventListener("input", renderProducts);
+
+    document.getElementById("bagBtn").addEventListener("click", () => document.getElementById("bagDrawer").classList.remove("hidden"));
+    document.getElementById("footerBagBtn").addEventListener("click", () => document.getElementById("bagDrawer").classList.remove("hidden"));
+    document.getElementById("closeBag").addEventListener("click", () => document.getElementById("bagDrawer").classList.add("hidden"));
+    document.getElementById("bagOverlay").addEventListener("click", () => document.getElementById("bagDrawer").classList.add("hidden"));
+
+    document.getElementById("openAdminBtn").addEventListener("click", () => {
+      renderAdminCatalog();
+      document.getElementById("adminDrawer").classList.remove("hidden");
+    });
+    document.getElementById("closeAdmin").addEventListener("click", () => document.getElementById("adminDrawer").classList.add("hidden"));
+    document.getElementById("adminOverlay").addEventListener("click", () => document.getElementById("adminDrawer").classList.add("hidden"));
+
+    document.getElementById("openSizeGuideBtn").addEventListener("click", () => document.getElementById("sizeModal").classList.remove("hidden"));
+    document.getElementById("closeSizeModal").addEventListener("click", () => document.getElementById("sizeModal").classList.add("hidden"));
+    document.getElementById("sizeOverlay").addEventListener("click", () => document.getElementById("sizeModal").classList.add("hidden"));
+    document.getElementById("unitInBtn").addEventListener("click", () => renderSizeTable("in"));
+    document.getElementById("unitCmBtn").addEventListener("click", () => renderSizeTable("cm"));
+
+    document.getElementById("closeLightbox").addEventListener("click", closeLightbox);
+    document.getElementById("lightbox").addEventListener("click", (e) => {
+      if (e.target.id === "lightbox") closeLightbox();
+    });
+
+    // Save WhatsApp Number
+    document.getElementById("saveWaBtn").addEventListener("click", () => {
+      const cleaned = document.getElementById("adminWaInput").value.replace(/\D/g, "");
+      if (cleaned.length < 10) {
+        showToast("Enter a valid number with country code");
+        return;
+      }
+      whatsappNumber = cleaned;
+      try {
+        localStorage.setItem(STORAGE_WA_KEY, whatsappNumber);
+      } catch (err) {}
+      syncWhatsAppLinks();
+      showToast("WhatsApp number updated");
+    });
+
+    // Add New Product
+    document.getElementById("addProdBtn").addEventListener("click", () => {
+      const name = document.getElementById("newProdName").value.trim();
+      const price = Number(document.getElementById("newProdPrice").value);
+      const category = document.getElementById("newProdCat").value;
+      const sizesRaw = document.getElementById("newProdSizes").value;
+      const image = document.getElementById("newProdImg").value.trim();
+      const desc = document.getElementById("newProdDesc").value.trim();
+
+      if (!name || !price) {
+        showToast("Please enter product name and price");
+        return;
+      }
+
+      const sizes = sizesRaw.split(",").map((s) => s.trim()).filter(Boolean);
+      products.unshift({
+        id: "p" + Date.now(),
+        name,
+        price,
+        category,
+        sizes: sizes.length ? sizes : ["M", "L"],
+        image,
+        desc: desc || "Boutique piece from Shahanas Designing Hub."
+      });
+      saveProducts();
+      renderCategories();
+      renderProducts();
+      renderAdminCatalog();
+
+      document.getElementById("newProdName").value = "";
+      document.getElementById("newProdPrice").value = "";
+      document.getElementById("newProdSizes").value = "";
+      document.getElementById("newProdImg").value = "";
+      document.getElementById("newProdDesc").value = "";
+      showToast("Product added to store");
+    });
+
+    // Reset Default Products
+    document.getElementById("resetDemoBtn").addEventListener("click", () => {
+      products = DEFAULT_PRODUCTS.slice();
+      saveProducts();
+      renderCategories();
+      renderProducts();
+      renderAdminCatalog();
+      showToast("Default 10 products restored");
+    });
+
+    // Copy JSON using execCommand for iframe compatibility
+    document.getElementById("copyJsonBtn").addEventListener("click", () => {
+      const textarea = document.createElement("textarea");
+      textarea.value = JSON.stringify(products, null, 2);
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand("copy");
+        showToast("Copied products.json to clipboard");
+      } catch (err) {
+        showToast("Could not copy — use Download JSON");
+      }
+      document.body.removeChild(textarea);
+    });
+
+    // Download JSON
+    document.getElementById("downloadJsonBtn").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(products, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "products.json";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Downloaded products.json");
+    });
+
+    // WhatsApp Checkout
+    document.getElementById("checkoutBtn").addEventListener("click", () => {
+      if (bag.length === 0) {
+        showToast("Your bag is empty");
+        return;
+      }
+      const lines = bag.map((item) => `• ${item.name} (x${item.qty}) — ${formatINR(item.price * item.qty)}`);
+      const total = bag.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const notes = document.getElementById("orderNotes").value.trim();
+      const message =
+        `Hi Shahanas Designing Hub, I'd like to place an order:\n\n` +
+        lines.join("\n") +
+        `\n\nEstimated Total: ${formatINR(total)}` +
+        (notes ? `\nNotes: ${notes}` : "") +
+        `\n\nPlease confirm availability and payment details.`;
+      window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+    });
+
+    // Custom Stitching Inquiry Submit
+    document.getElementById("stitchForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const garment = document.getElementById("garmentType").value;
+      const fabric = document.getElementById("fabricOption").value;
+      const name = document.getElementById("custName").value.trim();
+      const notes = document.getElementById("custNotes").value.trim();
+
+      const message =
+        `Hi Shahanas Designing Hub, Custom Stitching Inquiry:\n` +
+        `• Garment: ${garment}\n` +
+        `• Fabric: ${fabric}` +
+        (name ? `\n• Name: ${name}` : "") +
+        (notes ? `\n• Notes/Measurements: ${notes}` : "");
+      window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+    });
+
+    // Hash routing support (#product-p1, etc.)
+    function handleHashHighlight() {
+      const hash = window.location.hash;
+      if (!hash || !hash.startsWith("#product-")) return;
+      const el = document.querySelector(hash);
+      if (el) {
+        setTimeout(() => {
+          el.scrollIntoView({ behavior: "smooth", block: "center" });
+          el.classList.add("highlight-card");
+          setTimeout(() => el.classList.remove("highlight-card"), 2500);
+        }, 180);
+      }
+    }
+    window.addEventListener("hashchange", handleHashHighlight);
+
+    // Initialize Storefront
+    syncWhatsAppLinks();
+    renderCategories();
+    renderProducts();
+    renderBag();
+    renderSizeTable("in");
+    handleHashHighlight();
+  </script>
+</body>
+</html>
